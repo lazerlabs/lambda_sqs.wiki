@@ -24,8 +24,9 @@ This guide explains how to use the lambda-sqs project to handle Interactive Brok
 
 Set up an iPhone shortcut as shown in the provided screenshots:
 
-![iPhone Shortcut Configuration 1](link-to-image-1)
-![iPhone Shortcut Configuration 2](link-to-image-2)
+![IMG_6419](https://github.com/user-attachments/assets/2f2aac55-c82c-4c8f-84ba-4e67148d5066)
+![IMG_6420](https://github.com/user-attachments/assets/7e7755af-9ab6-4ffb-9172-d4267fcffca2)
+
 
 This shortcut will:
 1. Trigger when a message containing "Your requested authentication code:" is received.
