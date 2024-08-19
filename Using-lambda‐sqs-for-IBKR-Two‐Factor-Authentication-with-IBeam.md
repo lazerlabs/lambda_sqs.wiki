@@ -75,6 +75,3 @@ Configure the IBeam Docker container to use the External Request Handler for 2FA
 - [IBeam Documentation](https://github.com/Voyz/ibeam)
 - [AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/)
 - [Amazon SQS Documentation](https://docs.aws.amazon.com/sqs/)
-```
-
-This wiki page provides a comprehensive guide for users to set up and use the lambda-sqs project with IBeam for handling IBKR 2FA codes. It covers the setup process, explains how the system works, and includes sections on troubleshooting and security considerations. You can further customize this content based on your specific implementation details and any additional information you want to provide to your users.
