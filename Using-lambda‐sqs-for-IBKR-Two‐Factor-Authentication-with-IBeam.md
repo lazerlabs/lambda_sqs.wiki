@@ -72,7 +72,7 @@ Configure the IBeam Docker container to use the External Request Handler for 2FA
 
 ## Additional Resources
 
-- [IBeam Documentation](link-to-ibeam-docs)
+- [IBeam Documentation](https://github.com/Voyz/ibeam)
 - [AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/)
 - [Amazon SQS Documentation](https://docs.aws.amazon.com/sqs/)
 ```
